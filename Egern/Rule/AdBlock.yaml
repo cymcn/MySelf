@@ -1,6 +1,6 @@
 # Egern AdBlock Rule (Merged)
-# Total Domains: 102728
-# Updated: 2026-12-17 01:12:43
+# Total Domains: 102725
+# Updated: 2026-12-17 23:16:05
 # Sources: Repcz, AdRules, Anti-AD
 
 payload:
@@ -18514,7 +18514,6 @@ payload:
 - click.mail.theknot.com
 - click.marketing.carousell.com
 - click.moselo.com
-- click.mz.simba.taobao.com
 - click.nudevista.com
 - click.oneplus.cn
 - click.pockee.com
@@ -18537,7 +18536,6 @@ payload:
 - click.trycaviar.com
 - click.trycobble.com
 - click.tv.repubblica.it
-- click.tz.simba.taobao.com
 - click.union.vip.com
 - click.uol.com.br
 - click.uve.mobile.sina.cn
@@ -54879,7 +54877,6 @@ payload:
 - mckbpe.united-arrows.co.jp
 - mckiey.thun.com
 - mclean.f.360.cn
-- mclick.simba.taobao.com
 - mcloudglobal.com
 - mcmxgnbkvyypp.online
 - mcnfmjecjemgh.site
